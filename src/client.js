@@ -4,7 +4,7 @@ import { isTrackingEnabled } from 'webkit/analytics'
 import { bootIntercom } from 'webkit/analytics/intercom'
 // import { initTwitterPixel } from 'webkit/analytics/twitter'
 import { initGA } from 'webkit/analytics/ga'
-import { initAmplitude } from 'webkit/analytics/amplitude'
+// import { initAmplitude } from 'webkit/analytics/amplitude'
 import { newHeadScript } from 'webkit/analytics/utils'
 import { trackAppOpen } from 'webkit/analytics/events/general'
 import { ANON_EVENT } from 'webkit/ui/FollowButton/flow'
@@ -29,7 +29,7 @@ if (process.env.IS_PROD_MODE && process.env.IS_PROD_BACKEND) {
     newHeadScript('gtag("config", "UA-100571693-1");')
     newHeadScript('gtag("config", "G-H53MB0V33X");')
     // initTwitterPixel()
-    initAmplitude()
+    // initAmplitude()
   }
 }
 

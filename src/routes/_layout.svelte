@@ -50,7 +50,7 @@
   import { setContext } from 'svelte'
   import { stores } from '@sapper/app'
   import { isTrackingEnabled } from 'webkit/analytics'
-  import { updateAmplitude } from 'webkit/analytics/amplitude'
+  // import { updateAmplitude } from 'webkit/analytics/amplitude'
   import { trackPageView, trackLoginFinish } from 'webkit/analytics/events/general'
   import { getSavedLoginMethod } from 'webkit/analytics/events/utils'
   import { trackSignupFinish } from 'webkit/analytics/events/onboarding'
@@ -102,7 +102,7 @@
     if (isTrackingEnabled) {
       currentUser.subscribe((user) => {
         if (!user) return
-        updateAmplitude(user.id, user.username, user.email)
+        // updateAmplitude(user.id, user.username, user.email)
 
         let { method } = getSavedLoginMethod() || {}
         const { auth } = parseAuthSearchParams()
